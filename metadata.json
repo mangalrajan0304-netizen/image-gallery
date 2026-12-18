@@ -1,0 +1,6 @@
+{
+  "name": "Koma Archive",
+  "description": "A curated fine-art photography gallery featuring responsive bento and grid layouts, live photographic filters, smooth hover transitions, and a fullscreen lightbox viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
